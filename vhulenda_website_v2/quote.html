@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Get a quotation for CCTV installation, WiFi networking, alarms, DSTV, smart TV setup, data cabling, smart locks, intercoms and cabinet assembling from Vhulenda Trading Enterprise." />
+  <title>Get Quote | Vhulenda Trading Enterprise</title>
+  <link rel="icon" type="image/png" href="assets/vhulenda-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html" aria-label="Vhulenda Trading Enterprise home">
+        <img src="assets/vhulenda-logo.png" alt="Vhulenda Trading Enterprise logo" />
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu"
+        aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="work.html">Our Work</a>
+        <a href="about.html">About</a>
+        <a href="quote.html" class="active">Get Quote</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section quote-section" id="quote">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Get a quotation</p>
+        <h2>Tell us what you need</h2>
+        <p>Complete the form below. Your quote request will open on WhatsApp and also prepare an email message.</p>
+      </div>
+      <form class="quote-form reveal" id="quoteForm">
+        <div class="form-row">
+          <label>Full Name<input type="text" id="fullName" name="fullName" placeholder="Your full name"
+              required /></label>
+          <label>Phone Number<input type="tel" id="phone" name="phone" placeholder="Example: 064 826 2050"
+              required /></label>
+        </div>
+        <div class="form-row">
+          <label>Email Address<input type="email" id="email" name="email" placeholder="name@example.com" /></label>
+          <label>Service Needed<select id="service" name="service" required>
+              <option value="">Select service</option>
+              <option>CCTV Installation & Maintenance</option>
+              <option>House Wiring</option>
+              <option>Fault Findings</option>
+              <option>DSTV Installation</option>
+              <option>Signal Findings</option>
+              <option>DSTV Relocation</option>
+              <option>TV Mounting</option>
+              <option>Audio & Visuals</option>
+              <option>Smart Alarms</option>
+              <option>Intercoms</option>
+              <option>Smart Door Locks</option>
+              <option>Aluminium & Glass</option>
+              <option>Pivot Doors</option>
+              <option>WiFi & Networking</option>
+              <option>Data Cabling</option>
+              <option>Cabinet Assembling</option>
+              <option>Other</option>
+            </select></label>
+        </div>
+        <label>Location<input type="text" id="location" name="location" value="Tshivhulana Zone 4" required /></label>
+        <label>Message / Quote Details<textarea id="message" name="message" rows="5"
+            placeholder="Tell us what you need installed, number of cameras/rooms, preferred date, or any special request."
+            required></textarea></label>
+        <button class="btn btn-primary full" type="submit">Send Quote Request</button>
+        <p class="form-note" id="formNote">After clicking submit, WhatsApp will open first and your email app will also
+          prepare the same quote message.</p>
+      </form>
+    </section>
+  </main>
+
+  <a class="floating-whatsapp" id="floatingWhatsApp" href="#" target="_blank" rel="noopener"
+    aria-label="Message us on WhatsApp"><span class="wa-logo" aria-hidden="true">☏</span></a>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Vhulenda Trading Enterprise. Technology for Innovation.</p>
+    <p>Protecting What Matters Most | Professional Installation | Quality Products</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
